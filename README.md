@@ -30,7 +30,16 @@ Rassembler ces sources dans un modèle de données unique, traçable et document
 
 Le détail des fichiers sources (noms, empreintes SHA-256, dates de récupération, adresses de téléchargement) figure dans `04_DOCUMENTATION/RAW_FILES_MANIFEST.csv`.
 
-## Pages du tableau de bord (version 1.8)
+## Version du dashboard
+
+- Version actuelle : **v1.8.1**.
+- Carte géographique : les 18 États du Soudan (`SDN.001` à `SDN.018`) ; Abyei et Hala'ib sont exclus du périmètre cartographique (voir « Carte des 18 États »).
+- Avertissements COD-AB intégrés au tableau de bord : légende de la carte (page 2) et bloc « Géographie et carte » (page 5).
+- Modèle analytique inchangé par rapport à la v1.8 (tables, relations, mesures DAX et données) ; la v1.8.1 actualise la mention de version affichée dans l'en-tête des pages.
+- Le fichier Power BI (`.pbix`) n'est pas publié dans ce dépôt.
+- Le dépôt contient la documentation et les références autorisées (notes de conception, rapports de qualité, nomenclatures françaises) ; il ne contient ni les données RAW ni les données DTM.
+
+## Pages du tableau de bord (version 1.8.1)
 
 1. **Vue d'ensemble du Soudan** — indicateurs clés des besoins (HNRP 2026) et de l'insécurité alimentaire (IPC).
 2. **Besoins humanitaires** — PiN et populations ciblées par cluster, par groupe de population et par État, avec la carte des 18 États.
