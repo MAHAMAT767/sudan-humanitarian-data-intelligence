@@ -1,0 +1,53 @@
+# Données sources brutes et de référence : jamais publiées
+01_RAW_DATA/
+06_REFERENCE_RAW/
+
+# Données préparées, dont les données DTM restreintes
+02_PROCESSED_DATA/
+**/dtm_restricted/
+03_GEOGRAPHIC_DATA/
+
+# Scripts de préparation : non publiés
+scripts/
+
+# Fichiers Power BI et ressources dérivées : non publiés
+*.pbix
+*.pbit
+*.pbip
+*.Report/
+*.SemanticModel/
+.pbi/
+*.abf
+06_POWER_BI/ASSETS/*.json
+
+# Documents citant des totaux DTM : non publiés (5B-D04, S-06)
+04_DOCUMENTATION/MODEL_DESIGN/DATA_DICTIONARY.md
+04_DOCUMENTATION/MODEL_DESIGN/STAR_SCHEMA_DESIGN.md
+04_DOCUMENTATION/TRANSFORMATION_LOG.md
+05_QUALITY_REPORTS/PILOT_QC_REPORT.md
+
+# Sauvegardes, copies de travail et fichiers temporaires
+*_BACKUPS/
+*_travail/
+*.bak
+*.tmp
+~$*
+
+# Secrets et environnements locaux
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*
+secrets*
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
