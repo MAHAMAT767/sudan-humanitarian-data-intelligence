@@ -1,0 +1,5 @@
+code_source,valeur_source,code_associe,libelle_fr,cle_tri,statut,justification,note,valide_le
+JIAF_IDP,IDPs,,Personnes déplacées internes,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+JIAF_NONDISPLACED,Non-displaced,,Population non déplacée,,Validé — traduction de travail,"Arbitrage du 13/12/2026, plan technique §10.4 ; pas de forme française officielle trouvée",Ne pas assimiler aux « communautés d'accueil »,2026-12-13
+JIAF_RETURNEE,Returnees,,Personnes retournées,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Ne pas employer « Rapatriés »,2026-12-13
+JIAF_REFUGEE,Refugees,,Personnes réfugiées,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Infobulle : « Personnes réfugiées accueillies au Soudan »,2026-12-13

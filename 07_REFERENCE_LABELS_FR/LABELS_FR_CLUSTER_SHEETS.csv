@@ -1,0 +1,12 @@
+code_source,valeur_source,code_associe,libelle_fr,cle_tri,statut,justification,note,valide_le
+IC,Final PiN with refugee,,Intersectoriel,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Le PiN intersectoriel inclut les réfugiés,2026-12-13
+EDU,Education,,Éducation,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+FSL,Food Security and Livlihoods,,Sécurité alimentaire et moyens d'existence,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+HEA,Health,,Santé,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+NUT,Nutrition,,Nutrition,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+PRO,Protection,,Protection,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Périmètre toujours PROBABLE (C-09),2026-12-13
+NFI,Shelter NFI,,Abris et articles non alimentaires,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+WSH,WASH,,"Eau, assainissement et hygiène",,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Ordre conforme à l'IASC,2026-12-13
+SM,Site Management,,Gestion des sites,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",,2026-12-13
+MPC,,,Transferts monétaires à usages multiples,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Feuille MPC sans en-tête JIAF ; pas de PiN (règle existante O-10),2026-12-13
+RCF,RCF,,RCF,,Validé,"Arbitrage du 13/12/2026, plan technique §10.4","Sigle seul, non développé tant que sa signification n'est pas confirmée par la source ; distinct de « Refugee Response » (FTS, C-10 PROBABLE)",2026-12-13
