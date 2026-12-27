@@ -1,8 +1,0 @@
-code_source,valeur_source,code_associe,libelle_fr,cle_tri,statut,justification,note,valide_le
-1,1,,Phase 1 – Minimale,1,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Phase individuelle,2026-12-13
-2,2,,Phase 2 – Stress,2,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Phase individuelle,2026-12-13
-3,3,,Phase 3 – Crise,3,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Phase individuelle,2026-12-13
-4,4,,Phase 4 – Urgence,4,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Phase individuelle,2026-12-13
-5,5,,Phase 5 – Catastrophe/Famine,5,Validé,"Arbitrage du 13/12/2026, plan technique §10.4","Phase individuelle. Terminologie IPC selon le niveau : « Catastrophe » pour les ménages, « Famine » pour les zones ; une population en phase 5 n'est pas automatiquement en situation de famine (classification de zone)",2026-12-13
-3+,3+,,Phase 3 ou plus,6,Validé,"Arbitrage du 13/12/2026, plan technique §10.4","Agrégat des phases 3, 4 et 5 ; pas une phase individuelle, ne s'additionne pas aux phases 3 à 5",2026-12-13
-all,all,,Population analysée,0,Validé,"Arbitrage du 13/12/2026, plan technique §10.4",Total (dénominateur) ; pas une phase,2026-12-13
