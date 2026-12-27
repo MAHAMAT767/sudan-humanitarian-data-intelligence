@@ -47,7 +47,7 @@ Deux jeux de données HDX sont utilisés dans le projet complet :
 
 Pour ces deux jeux, HDX affiche « Creative Commons Attribution International (CC BY) », **sans numéro de version confirmé**, et indique « Humanitarian partners » comme source. L'absence de version confirmée ne vaut pas autorisation de réutilisation.
 
-**Aucune donnée, extraction, valeur ou visualisation HNRP/JIAF n'est incluse dans ce paquet.** La licence et l'attribution devront être confirmées au niveau des ressources exactes avant toute publication de contenu dérivé.
+**Aucune donnée ni extraction HNRP/JIAF n'est incluse dans ce paquet.** Deux captures d'écran du rapport Power BI montrant des visualisations dérivées de ces données sont incluses dans `docs/images`, avec attribution. La licence et l'attribution devront être confirmées au niveau des ressources exactes avant toute ouverture publique du dépôt.
 
 ## IPC — sécurité alimentaire
 

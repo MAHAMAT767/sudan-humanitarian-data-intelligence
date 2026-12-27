@@ -8,6 +8,28 @@ Sudan Humanitarian Data Intelligence est un projet indépendant de portfolio con
 
 Une présentation vidéo du tableau de bord Power BI est disponible sur LinkedIn : https://lnkd.in/p/duS5nS57
 
+## Aperçu du tableau de bord
+
+Captures du rapport Power BI v1.8.1 (décembre 2026). Les chiffres sont des instantanés de publications officielles, présentés tels que publiés.
+
+**Besoins humanitaires** : personnes dans le besoin et populations ciblées, par cluster et par État.
+
+![Page Besoins humanitaires](docs/images/01_besoins_humanitaires.png)
+
+*Données : HNRP 2026 / JIAF, OCHA et partenaires humanitaires, via HDX (licence indiquée sur HDX : CC BY). Carte adaptée des limites administratives COD-AB (OCHA, CC BY-IGO) : les limites et noms des États n'impliquent aucune approbation officielle des Nations Unies.*
+
+**Filtre État : Khartoum** : la page se met à jour pour l'État sélectionné.
+
+![Page Besoins humanitaires filtrée sur Khartoum](docs/images/02_filtre_etat_khartoum.png)
+
+*Mêmes sources que ci-dessus.*
+
+**Financement humanitaire** : besoins du plan et montants « funding » déclarés.
+
+![Page Financement humanitaire](docs/images/03_financement_humanitaire.png)
+
+*Données : based on Financial Tracking Service (FTS), 08/12/2026, https://fts.unocha.org/ (licence indiquée sur HDX : CC BY-IGO). Les montants déclarés ne correspondent pas nécessairement aux sommes reçues ou dépensées.*
+
 ## Périmètre de cette documentation
 
 Cette version est volontairement limitée à la documentation descriptive et méthodologique.
@@ -18,7 +40,7 @@ Elle ne contient :
 - aucun contenu IPC ou DTM ;
 - aucun fichier de géométrie ou de carte dérivée.
 
-Aucune capture d'écran n'est incluse dans ce paquet.
+Trois captures d'écran du rapport Power BI v1.8.1 sont incluses dans `docs/images` (voir « Aperçu du tableau de bord »). Elles montrent des visualisations dérivées de données publiques ; les sources sont indiquées sous chaque image.
 
 Les informations IPC sont exclues de cette version en attendant une clarification écrite sur le conflit entre la licence affichée sur HDX et les conditions IPC consultées. Les informations DTM sont exclues du périmètre public.
 
