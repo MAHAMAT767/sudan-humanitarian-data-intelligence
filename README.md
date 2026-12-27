@@ -4,6 +4,10 @@
 
 Sudan Humanitarian Data Intelligence est un projet indépendant de portfolio consacré à l'analyse et à la visualisation de l'information humanitaire relative au Soudan. Il présente une démarche de travail fondée sur la traçabilité des sources, la transparence méthodologique et la prudence dans la réutilisation des données.
 
+## Démonstration vidéo
+
+Une présentation vidéo du tableau de bord Power BI est disponible sur LinkedIn : https://lnkd.in/p/duS5nS57
+
 ## Périmètre de cette documentation
 
 Cette version est volontairement limitée à la documentation descriptive et méthodologique.
