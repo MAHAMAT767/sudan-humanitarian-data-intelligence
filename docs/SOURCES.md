@@ -60,7 +60,7 @@ Lors de la consultation du 18/12/2026, la page des conditions IPC n'a pas pu êt
 
 **Le conflit entre la licence HDX (CC0) et les conditions IPC (CC BY-NC-SA 3.0 IGO) est NON RÉSOLU.** Le projet ne choisit aucune licence à la place du fournisseur.
 
-**Décision de prudence : IPC est exclu de cette documentation publique préparatoire** jusqu'à réception d'une clarification écrite de l'IPC.
+**Décision de prudence : IPC est exclu de cette documentation publique** jusqu'à réception d'une clarification écrite de l'IPC.
 
 Sources :
 - HDX : https://data.humdata.org/dataset/sudan-acute-food-insecurity-country-data

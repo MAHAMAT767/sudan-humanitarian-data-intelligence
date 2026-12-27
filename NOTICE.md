@@ -38,6 +38,15 @@ Cette réserve ne s'applique pas aux données, métadonnées, noms, marques, ave
 
 Aucune licence ouverte n'est accordée sur cette documentation. Les contenus IPC et DTM restent exclus.
 
+## Captures d'écran du tableau de bord
+
+Les captures du dossier `docs/images` montrent des visualisations réalisées par l'auteur à partir de données tierces. Les sources sont indiquées sous chaque image dans le [README](README.md) :
+- besoins humanitaires : HNRP 2026 / JIAF, OCHA et partenaires humanitaires, via HDX (licence indiquée sur HDX : CC BY) ;
+- financement : « … based on Financial Tracking Service (FTS), 08/12/2026, https://fts.unocha.org/ » (CC BY-IGO) ;
+- carte : adaptation des limites administratives COD-AB (OCHA, CC BY-IGO), avec l'avertissement officiel reproduit ci-dessus.
+
+La réserve « tous droits réservés » porte sur la mise en forme propre au projet ; elle ne s'applique pas aux données de ces sources.
+
 ## Statut des traductions et libellés
 
 Les libellés français présents dans le projet complet peuvent constituer des adaptations de contenus tiers. Ils ne sont pas inclus dans ce paquet tant que les sources et conditions de réutilisation de chaque fichier n'ont pas été confirmées.

@@ -1,6 +1,6 @@
 # Sudan Humanitarian Data Intelligence
 
-**Documentation publique — version de préparation, 18 décembre 2026**
+**Documentation publique — mise à jour du 27 décembre 2026**
 
 Sudan Humanitarian Data Intelligence est un projet indépendant de portfolio consacré à l'analyse et à la visualisation de l'information humanitaire relative au Soudan. Il présente une démarche de travail fondée sur la traçabilité des sources, la transparence méthodologique et la prudence dans la réutilisation des données.
 
@@ -62,11 +62,11 @@ Le projet complet étudie plusieurs dimensions de la situation humanitaire : bes
 - [Sources et conditions de réutilisation](docs/SOURCES.md)
 - [Présentation du modèle analytique](docs/DATA_MODEL.md)
 - [Mentions et attributions](NOTICE.md)
-- [Contrôle avant publication](PUBLICATION_CHECKLIST.md)
+- [Contrôle de publication](PUBLICATION_CHECKLIST.md)
 
 ## Statut
 
-**Documentation préparatoire — non publiée et non approuvée pour publication.**
+**Documentation publique du projet, mise à jour le 27/12/2026.** La publication de ce dépôt a été décidée par l'auteur le 27/12/2026. Elle n'a pas fait l'objet d'une validation juridique ; les points encore ouverts sont listés dans [PUBLICATION_CHECKLIST.md](PUBLICATION_CHECKLIST.md).
 
 La présence d'une source dans la documentation ne signifie pas que ses données, extractions, cartes, indicateurs ou visualisations peuvent être redistribués. Toute publication de contenu dérivé doit respecter la licence et les conditions applicables à la ressource exacte utilisée.
 
